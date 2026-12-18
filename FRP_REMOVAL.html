@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ht">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#07111f">
+<title>DEBLOKEMVIT GSM SOLUTIONS</title>
+<style>
+:root{--bg:#07111f;--panel:#101f33;--blue:#26d7ff;--cyan:#7af0ff;--white:#f5fbff;--muted:#a9bbce;--line:rgba(122,240,255,.18)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 10%,#12395b 0,transparent 35%),radial-gradient(ellipse at 10% 45%,#102b45 0,transparent 30%),var(--bg);color:var(--white);font-family:Inter,Arial,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}.wrap{width:min(1140px,92%);margin:auto}
+nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.brand{font-weight:900;letter-spacing:.7px;font-size:17px}.brand span{color:var(--blue)}.links{display:flex;gap:28px;color:#c8d7e7;font-size:14px}.links a:hover{color:var(--cyan)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:12px;background:linear-gradient(135deg,#1dcfff,#2879ff);color:#03101d;font-weight:800;box-shadow:0 10px 30px #19bfff38;transition:.25s;border:0}.btn:hover{transform:translateY(-3px);box-shadow:0 15px 35px #19bfff65}
+.hero{min-height:650px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:30px;padding:65px 0 75px}.eyebrow{display:inline-flex;gap:9px;align-items:center;color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase;border:1px solid var(--line);padding:9px 13px;border-radius:30px;background:#0c2034}
+h1{font-size:clamp(42px,6vw,72px);line-height:1.02;letter-spacing:-2.8px;margin:22px 0}.gradient{background:linear-gradient(100deg,#fff 10%,#6feaff 55%,#638cff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);font-size:17px;line-height:1.8;max-width:540px}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}.btn.secondary{background:transparent;color:var(--white);border:1px solid #3c6a88;box-shadow:none}.trust{display:flex;gap:25px;margin-top:38px;color:#b8c9d8;font-size:12px}.trust strong{display:block;color:white;font-size:18px;margin-bottom:4px}
+.stage{height:460px;position:relative;display:grid;place-items:center;perspective:1000px}.orb{position:absolute;width:330px;height:330px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#60efff55,#1676ff20 42%,transparent 70%);filter:blur(5px);animation:pulse 4s ease-in-out infinite}.ring{position:absolute;width:390px;height:150px;border:1px solid #42dfff77;border-radius:50%;transform:rotate(-25deg);box-shadow:0 0 25px #16bfff25;animation:spin 12s linear infinite}.ring.two{width:430px;height:180px;transform:rotate(55deg);animation-direction:reverse;border-color:#4c82ff66}
+.phone{position:relative;width:205px;height:390px;border-radius:34px;padding:8px;background:linear-gradient(145deg,#e6faff,#233c58 28%,#07101c 75%,#63eaff);box-shadow:25px 35px 55px #0009,-8px -5px 30px #56dfff25;transform:rotateY(-17deg) rotateX(7deg);animation:float 5s ease-in-out infinite}
+.screen{height:100%;border-radius:27px;background:radial-gradient(circle at 50% 35%,#1b80b8,#08162b 65%);overflow:hidden;position:relative;border:2px solid #0c1827}.notch{position:absolute;top:8px;left:50%;transform:translateX(-50%);width:75px;height:18px;border-radius:15px;background:#030911;z-index:2}
+.screen-content{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px}.screen-logo{font-size:13px;font-weight:900;letter-spacing:1px;color:#9cf4ff}.screen-chip{font-size:68px;filter:drop-shadow(0 0 20px #38dfff);margin:24px 0}.screen-caption{font-size:10px;color:#c9e9ff;letter-spacing:2px}.float-card{position:absolute;padding:14px 17px;border:1px solid #6eeaff55;background:linear-gradient(145deg,#163653dd,#0b1b30dd);backdrop-filter:blur(12px);border-radius:15px;box-shadow:0 15px 35px #0006;font-size:12px;color:#dffaff}.float-card b{display:block;color:white;font-size:14px;margin-bottom:4px}.fc1{top:70px;right:0;transform:rotateY(-12deg)}.fc2{bottom:55px;left:-10px;transform:rotateY(10deg)}
+section{padding:75px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 40px}.section-head h2{font-size:clamp(30px,4vw,43px);margin:0 0 12px}.section-head p{color:var(--muted);line-height:1.7}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{padding:27px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,#142b43aa,#0a1728cc);box-shadow:inset 0 1px #ffffff0c;transition:.3s}.service:hover{transform:translateY(-8px) rotateX(2deg);border-color:#50dfff88;box-shadow:0 20px 45px #0005}.ico{width:52px;height:52px;border-radius:15px;display:grid;place-items:center;font-size:25px;background:linear-gradient(145deg,#1c7194,#173b67);box-shadow:0 8px 20px #12bfff22}.service h3{margin:20px 0 9px}.service p{margin:0;color:var(--muted);font-size:14px;line-height:1.7}
+.banner{padding:38px;border-radius:25px;background:linear-gradient(110deg,#123b5d,#0b2039 65%,#182e60);border:1px solid #53dfff44;display:flex;justify-content:space-between;align-items:center;gap:25px;box-shadow:0 25px 60px #0005}.banner h2{font-size:clamp(25px,4vw,38px);margin:0 0 8px}.banner p{margin:0;color:#c0d4e6}
+footer{border-top:1px solid var(--line);padding:28px 0;color:#91a9bf;font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@keyframes float{0%,100%{transform:translateY(0) rotateY(-17deg) rotateX(7deg)}50%{transform:translateY(-17px) rotateY(-11deg) rotateX(5deg)}}@keyframes spin{to{transform:rotate(335deg)}}@keyframes pulse{50%{transform:scale(1.13);opacity:.7}}
+@media(max-width:800px){.links{display:none}.hero{grid-template-columns:1fr;padding-top:55px;text-align:center}.lead{margin:auto}.actions,.trust{justify-content:center}.stage{height:420px}.services{grid-template-columns:1fr}.banner{flex-direction:column;text-align:center}.fc1{right:0}.fc2{left:0}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+
+.download-groups{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.download-panel{padding:26px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,#142b43aa,#0a1728cc)}
+.download-panel h3{margin:0 0 18px;font-size:22px}
+.download-list{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.download-link{display:flex;align-items:center;gap:10px;padding:13px 14px;border:1px solid #3b6c88;border-radius:12px;background:#0b1c30;color:#e7faff;font-size:13px;font-weight:700;transition:.2s}
+.download-link:hover{border-color:var(--cyan);background:#123452;transform:translateY(-2px)}
+.download-link span{color:var(--cyan);font-size:17px}
+.download-note{color:var(--muted);font-size:13px;line-height:1.6;margin:-5px 0 20px}
+@media(max-width:800px){.download-groups{grid-template-columns:1fr}}
+
+
+.legacy{padding:55px 0}
+.legacy .container{width:min(1140px,92%);margin:0 auto}
+.legacy section.container{padding:28px;margin:25px auto;border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,#10243aee,#091727ee);overflow-x:auto}
+.legacy h1,.legacy h2,.legacy h3{color:#f5fbff;letter-spacing:0}
+.legacy h1{font-size:28px}.legacy h2{font-size:25px}
+.legacy p{color:#b9cadd;line-height:1.65}
+.legacy ul{padding-left:20px}.legacy li{margin:9px 0;color:#dceeff}
+.legacy li a{color:#91eaff;text-decoration:none}.legacy li a:hover{text-decoration:underline}
+.legacy img{max-width:24px;max-height:24px;object-fit:contain;vertical-align:middle;margin-right:7px}
+.legacy table{width:100%;border-collapse:collapse;color:#e9f7ff;margin:15px 0}
+.legacy th,.legacy td{padding:12px;border-bottom:1px solid #31506b;text-align:left}
+.legacy th{color:#80eaff;background:#102b45}.legacy tr:hover td{background:#10263c}
+.legacy .major{text-align:center}.legacy hr{border:0;border-top:1px solid var(--line);margin:22px 0}
+.legacy .text-danger{color:#ffb8a9!important}
+.legacy a[href=""]{color:#9aafc0}.legacy .link-placeholder{color:#9aafc0}
+@media(max-width:800px){.legacy section.container{padding:18px}.legacy table{min-width:620px}.legacy .container{max-width:100%;overflow-x:auto}}
+
+</style>
+</head>
+<body>
+<header class="wrap"><nav><a class="brand" href="#"><span>DEBLOKEMVIT</span> GSM SOLUTIONS</a><div class="links"><a href="#akeyi">Akèy</a><a href="#sèvis">Sèvis nou yo</a><a href="#downloads-frp">Downloads / FRP</a><a href="#download-library">Bibliyotèk</a><a href="#kontak">Kontakte nou</a></div><a class="btn" href="#kontak">Pale avèk nou</a></nav></header>
+<main>
+<section class="wrap hero" id="akeyi">
+<div><div class="eyebrow">✦ Teknoloji • Konfyans • Solisyon</div><h1>Telefòn ou.<br><span class="gradient">Solisyon nou.</span></h1><p class="lead">Byenvini sou DEBLOKEMVIT GSM SOLUTIONS. Nou la pou ede w ak sèvis telefòn, déblotaj ak solisyon GSM. Sèvis serye, akonpayman pwofesyonèl.</p><div class="actions"><a class="btn" href="#kontak">Jwenn sèvis ou bezwen an&nbsp; ↗</a><a class="btn secondary" href="#sèvis">Dekouvri sèvis yo</a></div><div class="trust"><div><strong>GSM</strong>Solisyon telefòn</div><div><strong>3D</strong>Eksperyans modèn</div><div><strong>24/7</strong>Voye mesaj nenpòt lè</div></div></div>
+<div class="stage" aria-label="Ilistrasyon telefòn 3D"><div class="orb"></div><div class="ring"></div><div class="ring two"></div><div class="phone"><div class="screen"><div class="notch"></div><div class="screen-content"><div class="screen-logo">DEBLOKEMVIT</div><div class="screen-chip">📱</div><div class="screen-caption">GSM SOLUTIONS</div></div></div></div><div class="float-card fc1"><b>⚡ Solisyon GSM</b>Teknoloji nan men ou</div><div class="float-card fc2"><b>🔓 Déblotaj telefòn</b>Èd pou aparèy ou</div></div>
+</section>
+<section id="sèvis"><div class="wrap"><div class="section-head"><h2>Sèvis nou yo</h2><p>Yon sèl kote pou jwenn èd ak bezwen telefòn ak teknoloji ou. Kontakte nou pou konfime sèvis ki disponib la.</p></div><div class="services">
+<article class="service"><div class="ico">🔓</div><h3>Déblotaj telefòn</h3><p>Èd pou déblotaj telefòn ak kesyon ki gen rapò ak rezo. Disponibilite depann de modèl aparèy la.</p></article>
+<article class="service"><div class="ico">📲</div><h3>Solisyon GSM</h3><p>Enfòmasyon ak asistans pou diferan bezwen GSM ak aparèy mobil.</p></article>
+<article class="service"><div class="ico">🛠️</div><h3>Asistans teknik</h3><p>Eksplike pwoblèm telefòn ou an pou nou ka gide w sou pwochen etap la.</p></article>
+</div></div></section>
+
+<section id="downloads-frp">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Downloads / FRP</h2>
+      <p>Tout zouti ak resous ou bezwen yo nan yon sèl kote. Bouton yo pare pou ou ajoute lyen telechajman yo pita.</p>
+    </div>
+    <div class="download-groups">
+      <div class="download-panel">
+        <h3>📥 Downloads</h3>
+        <p class="download-note">Ajoute lyen fichye oswa zouti ou yo sou chak bouton.</p>
+        <div class="download-list">
+          <a class="download-link" href="#" onclick="return false" aria-label="Ajoute lyen Downloads 01"><span>↓</span> Download 01</a>
+          <a class="download-link" href="#" onclick="return false" aria-label="Ajoute lyen Downloads 02"><span>↓</span> Download 02</a>
+          <a class="download-link" href="#" onclick="return false" aria-label="Ajoute lyen Downloads 03"><span>↓</span> Download 03</a>
+          <a class="download-link" href="#" onclick="return false" aria-label="Ajoute lyen Downloads 04"><span>↓</span> Download 04</a>
+          <a class="download-link" href="#" onclick="return false" aria-label="Ajoute lyen Downloads 05"><span>↓</span> Download 05</a>
+          <a class="download-link" href="#" onclick="return false" aria-label="Ajoute lyen Downloads 06"><span>↓</span> Download 06</a>
+          <a class="download-link" href="#" onclick="return false" aria-label="Ajoute lyen Downloads 07"><span>↓</span> Download 07</a>
+          <a class="download-link" href="#" onclick="return false" aria-label="Ajoute lyen Downloads 08"><span>↓</span> Download 08</a>
+          <a class="download-link" href="#" onclick="return false" aria-label="Ajoute lyen Downloads 09"><span>↓</span> Download 09</a>
+          <a class="download-link" href="#" onclick="return false" aria-label="Ajoute lyen Downloads 10"><span>↓</span> Download 10</a>
+        </div>
+      </div>
+
+    </div>
+<section class="legacy" id="download-library">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Bibliyotèk resous ak downloads</h2>
+      <p>Kontni, lis zouti, drivers, lyen ak fichye ki te deja sou ansyen sit ou a rete la.</p>
+    </div>
+<section class="container">
+<div class="container">
+<header class="major">
+<h2>FRP_BYPASS_APK &amp; Direct Open APPS
+                </h2>
+<p>you can download all necesary files here to remove FRPLOCK!</p>
+<hr/>
+</header>
+</div>
+<div class="row 100%">
+<div>
+<h1>Direct Open Apps</h1>
+<p class="direct-apps-note">Klike sou yon aplikasyon pou ouvri li sou telefòn Android ou. Si aplikasyon an pa disponib, lyen an ap mennen w sou paj ofisyèl li a lè sa posib.</p>
+<style>
+.direct-apps-list{list-style:none!important;padding:0!important;margin:18px 0!important;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.direct-apps-list li{margin:0!important;padding:0!important}
+.direct-apps-list a{display:flex;align-items:center;gap:12px;min-height:62px;padding:12px 14px;border:1px solid rgba(75,160,255,.28);border-radius:12px;background:rgba(18,42,72,.55);text-decoration:none!important;transition:transform .2s,border-color .2s,background .2s}
+.direct-apps-list a:hover{transform:translateY(-2px);border-color:#39a9ff;background:rgba(24,67,108,.75)}
+.direct-apps-list img{width:30px;height:30px;object-fit:contain;flex:0 0 30px}
+.direct-apps-list strong{color:inherit}
+.direct-apps-note{opacity:.82;font-size:.95em}
+</style>
+<ul class="direct-apps-list">
+<li><a href="intent://com.google.android.googlequicksearchbox/#Intent;scheme=android-app;package=com.google.android.googlequicksearchbox;end" aria-label="Ouvri Google Search"><img src="https://cdn.simpleicons.org/google/4285F4" alt="Logo Google"/><strong>Open Google Search</strong></a></li>
+<li><a href="intent://com.sec.android.app.samsungapps/#Intent;scheme=android-app;package=com.sec.android.app.samsungapps;end" aria-label="Ouvri Galaxy Store"><img src="https://cdn.simpleicons.org/samsung/1428A0" alt="Logo Samsung"/><strong>Open Galaxy Store</strong></a></li>
+<li><a href="intent://com.android.settings/#Intent;scheme=android-app;package=com.android.settings;end" aria-label="Ouvri Settings"><img src="https://cdn.simpleicons.org/android/3DDC84" alt="Logo Android"/><strong>Open Settings</strong></a></li>
+<li><a href="intent://com.sec.android.app.myfiles/#Intent;scheme=android-app;package=com.sec.android.app.myfiles;end" aria-label="Ouvri My Files"><img src="https://cdn.simpleicons.org/files/4285F4" alt="Logo Files"/><strong>Open My Files</strong></a></li>
+<li><a href="intent://com.android.settings/#Intent;scheme=android-app;package=com.android.settings;end" aria-label="Ouvri paramèt sekirite ekran"><img src="https://cdn.simpleicons.org/keepassxc/6CAC4D" alt="Ikòn sekirite"/><strong>Screen Lock Settings</strong></a></li>
+<li><a href="intent://com.google.android.youtube/#Intent;scheme=android-app;package=com.google.android.youtube;S.browser_fallback_url=https%3A%2F%2Fwww.youtube.com%2F;end" aria-label="Ouvri YouTube"><img src="https://cdn.simpleicons.org/youtube/FF0000" alt="Logo YouTube"/><strong>Open YouTube</strong></a></li>
+<li><a href="intent://com.sec.android.app.launcher/#Intent;scheme=android-app;package=com.sec.android.app.launcher;end" aria-label="Ouvri Samsung Home"><img src="https://cdn.simpleicons.org/samsung/1428A0" alt="Logo Samsung"/><strong>Open Home Launcher</strong></a></li>
+<li><a href="https://accounts.google.com/" target="_blank" rel="noopener noreferrer" aria-label="Ale sou Google Account"><img src="https://cdn.simpleicons.org/google/4285F4" alt="Logo Google"/><strong>Google Account Sign-in</strong></a></li>
+<li><a href="https://galaxy.store/setting" target="_blank" rel="noopener noreferrer" aria-label="Android Hidden Settings"><img src="https://cdn.simpleicons.org/android/3DDC84" alt="Logo Android"/><strong>Android Hidden Settings</strong></a></li>
+<li><a href="intent://com.rrivenllc.shieldx/#Intent;scheme=android-app;package=com.rrivenllc.shieldx;S.browser_fallback_url=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.rrivenllc.shieldx;end" aria-label="Ouvri Alliance Shield"><img src="https://cdn.simpleicons.org/shield/16A5A3" alt="Logo sekirite"/><strong>Open Alliance Shield</strong></a></li>
+<li><a href="intent://com.sec.android.app.sbrowser/#Intent;scheme=android-app;package=com.sec.android.app.sbrowser;S.browser_fallback_url=https%3A%2F%2Fapps.samsung.com%2Fappquery%2FappDetail.as%3FappId%3Dcom.sec.android.app.sbrowser;end" aria-label="Ouvri Samsung Internet"><img src="https://cdn.simpleicons.org/samsunginternet/1428A0" alt="Logo Samsung Internet"/><strong>Open Samsung Internet</strong></a></li>
+<li><a href="intent://com.android.chrome/#Intent;scheme=android-app;package=com.android.chrome;S.browser_fallback_url=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.android.chrome;end" aria-label="Ouvri Chrome"><img src="https://cdn.simpleicons.org/googlechrome/4285F4" alt="Logo Chrome"/><strong>Open Chrome</strong></a></li>
+</ul>
+<ul class="legacy-download-list"><li><a href="APK/Apex_Launcher.apk"><img alt="Apex Launcher" data-lazy-loaded="1" height="20" src="https://img.utdstc.com/icons/apex-launcher-android.png:225" width="20"/><strong>Apex_Launcher</strong></a></li></ul>
+
+</div>
+<br/>
+<br/>
+</div>
+</section>
+      <div class="download-panel">
+        <h3>🔐 FRP</h3>
+        <p class="download-note">Ajoute lyen resous FRP ou yo sou chak bouton.</p>
+        <div class="download-list">
+          <a class="download-link" href="#" onclick="return false" aria-label="Ajoute lyen FRP 01"><span>↗</span> FRP 01</a>
+          <a class="download-link" href="#" onclick="return false" aria-label="Ajoute lyen FRP 02"><span>↗</span> FRP 02</a>
+          <a class="download-link" href="#" onclick="return false" aria-label="Ajoute lyen FRP 03"><span>↗</span> FRP 03</a>
+          <a class="download-link" href="#" onclick="return false" aria-label="Ajoute lyen FRP 04"><span>↗</span> FRP 04</a>
+          <a class="download-link" href="#" onclick="return false" aria-label="Ajoute lyen FRP 05"><span>↗</span> FRP 05</a>
+          <a class="download-link" href="#" onclick="return false" aria-label="Ajoute lyen FRP 06"><span>↗</span> FRP 06</a>
+          <a class="download-link" href="#" onclick="return false" aria-label="Ajoute lyen FRP 07"><span>↗</span> FRP 07</a>
+          <a class="download-link" href="#" onclick="return false" aria-label="Ajoute lyen FRP 08"><span>↗</span> FRP 08</a>
+          <a class="download-link" href="#" onclick="return false" aria-label="Ajoute lyen FRP 09"><span>↗</span> FRP 09</a>
+          <a class="download-link" href="#" onclick="return false" aria-label="Ajoute lyen FRP 10"><span>↗</span> FRP 10</a>
+        </div>
+      </div>
+<section class="container">
+<div class="container">
+<header class="major">
+<h2>DOWNLOADS
+    </h2>
+<p>Stay tuned we are workin hard everyday to bring you Useful ToolS</p>
+<hr/>
+</header>
+
+<br/>
+<h2>SmartPhones Drivers</h2>
+<p class="text-danger">Those tools Are free we are not responsible for breaking any phone Use them at your own Risk!!!</p>
+<table class="table table-striped">
+<thead>
+<tr>
+<th scope="col">#</th>
+<th scope="col">PHONE</th>
+<th scope="col">TYPE</th>
+<th scope="col">DOWNLOADS</th>
+</tr>
+</thead>
+<tbody>
+<tr><th scope="row">1</th><td>Samsung</td><td>driver</td><td><a href="DRIVERS/SAMSUNG DRIVERS.rar">Download</a></td></tr>
+<tr><th scope="row">2</th><td>LG</td><td>driver</td><td><a href="DRIVERS/LG DRIVERS.rar">Download</a></td></tr>
+<tr><th scope="row">3</th><td>Motorola</td><td>driver</td><td><a href="DRIVERS/MOTOROLA DRIVERS.rar">Download</a></td></tr>
+<tr><th scope="row">4</th><td>Zte</td><td>driver</td><td><a href="DRIVERS/ZTE DRIVERS.rar">Download</a></td></tr>
+<tr><th scope="row">5</th><td>DCSD Drivers(iphone)</td><td>driver</td><td><a href="DRIVERS/DCSD DRIVERS.rar">Download</a></td></tr>
+<tr><th scope="row">6</th><td>Huawei</td><td>driver</td><td><a href="DRIVERS/HUAWEI DRIVERS.rar">Download</a></td></tr>
+<tr><th scope="row">7</th><td>Alcatel</td><td>driver</td><td><a href="DRIVERS/ALCATEL DRIVERS.rar">Download</a></td></tr>
+<tr><th scope="row">8</th><td>Visual C-Runtimes</td><td>programm</td><td><a href="DRIVERS/VISUAL C-RUNTIMES.rar">Download</a></td></tr>
+<tr><th scope="row">9</th><td>Htc</td><td>driver</td><td><a href="DRIVERS/HTC DRIVERS.rar">Download</a></td></tr>
+<tr><th scope="row">10</th><td>USB Redirector</td><td>programm</td><td><a href="DRIVERS/USB+REDIRECTOR+1.9.7 (5).rar">Download</a></td></tr>
+<tr><th scope="row">11</th><td>Mediatek</td><td>driver</td><td><a href="DRIVERS/MEDIATEK DRIVERS.rar">Download</a></td></tr>
+<tr><th scope="row">12</th><td>Spd</td><td>driver</td><td><a href="DRIVERS/SPRD DRIVERS.rar">Download</a></td></tr>
+<tr><th scope="row">13</th><td>ALL DRIVERS DOWNLOADS</td><td>driver</td><td><a href="DRIVERS/ALL DRIVERS.rar">Download</a></td></tr>
+<tr><th scope="row">14</th><td>USB DISK</td><td>driver</td><td><a href="DRIVERS/LIBUSB.rar">Download</a></td></tr>
+</tbody>
+</table>
+
+
+<br/>
+</div>
+</section>
+  </div>
+</section>
+  </div>
+</section>
+
+
+
+
+<section class="wrap" id="kontak"><div class="banner"><div><h2>Ou bezwen yon solisyon?</h2><p>Ekri nou pou pale sou telefòn ou ak sèvis ou bezwen an.</p></div><a class="btn" href="https://wa.me/50948402740?text=Bonjou%20DEBLOKEMVIT%20GSM%20SOLUTIONS%2C%20mwen%20bezwen%20enf%C3%B2masyon%20sou%20s%C3%A8vis%20nou%20yo.">Kontakte nou sou WhatsApp ↗</a></div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 DEBLOKEMVIT GSM SOLUTIONS</span><span>Teknoloji ki konekte w ak solisyon.</span></div></footer>
+</body></html>
